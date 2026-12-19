@@ -11,12 +11,19 @@ To write a Python program that creates a **Student** class with a **default cons
 5. **Execute the Program**: Instantiate the `Student` class and call the `show` method.
 
 ## 🧾 Program
-
-<img width="702" height="265" alt="Screenshot 2026-12-19 160618" src="https://github.com/user-attachments/assets/54b366ef-35d2-4822-b1d8-87df0f1a548e" />
-
+~~~
+name = input()
+class Student:
+    def __init__(self):
+        self.a = name
+    def show(self):
+        print("This is non-parameterized constructor")
+        print("Welcome", self.a)
+obj = Student()
+obj.show()
+~~~
 ## Output
-
-<img width="1117" height="168" alt="Screenshot 2026-12-19 160610" src="https://github.com/user-attachments/assets/8c40ee78-36b0-426d-8249-afd821f0334f" />
+<img width="545" height="87" alt="image" src="https://github.com/user-attachments/assets/86a175b2-fc87-4137-a2b3-905ea8bb61ab" />
 
 ## Result
 Thus the Given Program is Successfully Done
