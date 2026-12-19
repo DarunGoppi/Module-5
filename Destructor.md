@@ -21,13 +21,18 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-
-<img width="702" height="265" alt="Screenshot 2026-12-19 160618" src="https://github.com/user-attachments/assets/802a15ec-b7ea-473b-83d2-89fa16fe4901" />
-
+~~~
+class Demo:
+    def __init__(self):
+        self.status = "Alive"
+        print(self.status)
+    def __del__(self):
+        print("Object is being destroyed")
+obj = Demo()
+del obj
+~~~
 ## 🧪 Output
-
-<img width="1092" height="95" alt="Screenshot 2026-12-19 160806" src="https://github.com/user-attachments/assets/8e3d17de-92f4-437d-9815-4e0d54038dd6" />
+<img width="551" height="82" alt="image" src="https://github.com/user-attachments/assets/47dea060-65d4-4cd1-9ff6-8c275bbdbf4a" />
 
 ## Result
-
 Thus the Given Program is Successfully Done
